@@ -1,0 +1,5 @@
+<Eurobot>
+    <homologacion HOST="localhost" BASE="eurobot_TEST_HOMOLOGACION" USER="root" PASS="root" TIME="100" SAVE="FALSE"/>
+</Eurobot>
+
+
